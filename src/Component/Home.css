@@ -1,0 +1,183 @@
+body {
+  background: linear-gradient(-45deg, #F7a72B, #F1429B, #20A1E4, #17D39D);
+  background-size: 500% 100%;
+  animation: gradient 20s ease infinite;
+ /* min-height: 100vh; */
+  margin: 0;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.firstsec {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.MyName {
+  color: white;
+  font-family: "Sarvatrik Latin Variable";
+  font-size: 80px;
+  margin: 0; 
+}
+p {
+  color: white;
+  font-family: "Sarvatrik Latin Variable";
+  font-size: 30px;
+  margin-top: 10px;
+  position: relative;
+}
+
+p::before {
+  content: "•";
+  color: white;
+  margin-right: 8px; 
+  font-size: 30px;
+}
+
+.secSection.show {
+  opacity: 1;
+  transform: translateY(1);
+}
+
+
+
+.secSection p {
+  font-size: 30px;
+  line-height: 1.8;
+}
+
+.secSection h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  color: azure;
+  text-decoration: underline;
+}
+.hash-links-container {
+  text-align: center;        
+  margin-top: 20px;          
+  font-size: 18px;            
+}
+
+.hash-links-container a {
+  text-decoration: none;     
+  color: white;             
+  margin: 0 9px;              
+font-size: 20px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.hash-links-container a:hover {
+  color: #00d8ff;           
+}
+.hash-links-container span
+{
+  color: white;
+}
+.skills-section {
+  margin-top: 80px; /* تبعد عن About Me */
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: white;
+}
+
+.skills-container {
+  display: flex;
+  flex-direction: column; /* كل واحدة في صف لوحدها */
+  gap: 15px;
+}
+
+.skill-card {
+  background-color: white; /* خلفية بيضاء */
+  color: black;
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 22px;
+  font-weight: 600;
+  width: 100%; /* بعرض الصفحة */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.skill-card:hover {
+  transform: scale(1.02);
+}
+
+.weak-skill {
+  opacity: 0.7;
+  font-style: italic;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.projects-section {
+  padding: 60px 20px;
+  background-color: #111; /* خلفية داكنة */
+  color: white;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background-color: white;
+  color: black;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: white;
+  background-color: #00d8ff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.project-card a:hover {
+  background-color: #00aacc;
+}
